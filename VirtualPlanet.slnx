@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/VirtualPlanet.Kernel/VirtualPlanet.Kernel.csproj" />
+  <Project Path="src/VirtualPlanet.Cli/VirtualPlanet.Cli.csproj" />
+  <Project Path="tests/VirtualPlanet.Tests/VirtualPlanet.Tests.csproj" />
+</Solution>

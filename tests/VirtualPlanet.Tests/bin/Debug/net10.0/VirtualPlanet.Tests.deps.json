@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "VirtualPlanet.Tests/1.0.0": {
+        "dependencies": {
+          "VirtualPlanet.Kernel": "1.0.0"
+        },
+        "runtime": {
+          "VirtualPlanet.Tests.dll": {}
+        }
+      },
+      "VirtualPlanet.Kernel/1.0.0": {
+        "runtime": {
+          "VirtualPlanet.Kernel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VirtualPlanet.Tests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VirtualPlanet.Kernel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

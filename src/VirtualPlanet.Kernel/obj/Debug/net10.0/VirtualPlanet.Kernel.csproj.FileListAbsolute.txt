@@ -1,0 +1,11 @@
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/bin/Debug/net10.0/VirtualPlanet.Kernel.deps.json
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/bin/Debug/net10.0/VirtualPlanet.Kernel.dll
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/bin/Debug/net10.0/VirtualPlanet.Kernel.pdb
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.AssemblyInfoInputs.cache
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.AssemblyInfo.cs
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.csproj.CoreCompileInputs.cache
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.dll
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/refint/VirtualPlanet.Kernel.dll
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/VirtualPlanet.Kernel.pdb
+/Users/kaustubhdevasthali/.codex/.chatgpt-projects/g-p-69f05dc640688191a88ee401ac9deef7/virtual-planet/src/VirtualPlanet.Kernel/obj/Debug/net10.0/ref/VirtualPlanet.Kernel.dll
